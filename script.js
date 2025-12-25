@@ -44,7 +44,7 @@ function makeMessages(name, i) {
   `${name} — Birthday wish: tumhara dil hamesha itna hi soft rahe — jaise freshly baked cake. 🎂💗`,
   `${name} — Duniya ke sabse cute insan ko Happy Birthday! May your sparkle never fade. 💖✨`
   ];
-  return variants[i % variants.length] + "\n\n— From Kirtan ✨";
+  return variants[i % variants.length] + "\n\n— From xyz ✨";
 }
 
 // Build slides
@@ -52,7 +52,7 @@ slides.push({ theme: 'vempire', title: 'Happy Birthday Gauri ✨', body: 'Happy 
 for (let i = 0; i < 12; i++) slides.push({ theme: 'vempire', title: 'Vempire', body: makeMessages('Vempire', i) });
 for (let i = 13; i < 24; i++) slides.push({ theme: 'gauri', title: 'Gauri', body: makeMessages('Gauri', i) });
 for (let i = 25; i < 38; i++) slides.push({ theme: 'riddhi', title: 'Riddhi', body: makeMessages('Riddhi', i) });
-slides.push({ theme: 'gauri', title: 'With love', body: 'With love — May this year be kind to you, and may you be celebrated every day. — From Kirtan ✨' });
+slides.push({ theme: 'gauri', title: 'With love', body: 'With love — May this year be kind to you, and may you be celebrated every day. — From xyz ✨' });
 
 // -----------------------------
 // 2. DOM Elements & State
@@ -89,7 +89,7 @@ function applyToInner(slide, inner) {
   inner.querySelector('.title').textContent = slide.title;
   inner.querySelector('.cursive').textContent = slide.title;
   inner.querySelector('.body').textContent = slide.body;
-  inner.querySelector('.sign').textContent = '— From Kirtan ✨';
+  inner.querySelector('.sign').textContent = '— From xyz ✨';
   
   const bodyEl = inner.querySelector('.body');
   bodyEl.style.opacity = 0;
